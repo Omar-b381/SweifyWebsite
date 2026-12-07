@@ -1,8 +1,10 @@
-/* Sweify & Partners — v3 corporate site.
+/* Sweify & Partners — v4 holding-group layout.
    Identity (inferred from the company's Facebook page):
    dark green #102B26, gold #B99B62, off-white #F1F5F2, Cairo.
-   Clean institutional design: generous whitespace, one strong hero,
-   restrained gold accents. No post-card styling, no decorative numbers. */
+   Layout follows a holding-group structure (hero → stats band → sectors →
+   programs → journey timeline → values → leadership → contact):
+   big numerals in the stats band, a vertical timeline for the journey,
+   wide calm sections. Content is Sweify's own only. */
 
 :root {
   --green: #102B26;
@@ -116,6 +118,37 @@ img { max-width: 100%; height: auto; }
 }
 .cta-row { display: flex; flex-wrap: wrap; gap: 14px; }
 
+/* ---------- stats band: big numerals, hairline dividers ---------- */
+.stats-band { background: var(--white); padding: 40px 0; border-bottom: 1px solid var(--line); }
+.stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); text-align: center; }
+.stat b {
+  display: block; font-size: 56px; line-height: 1.1; font-weight: 800;
+  color: var(--gold); font-variant-numeric: tabular-nums;
+}
+.stat span { display: block; margin-top: 6px; font-size: 15px; font-weight: 600; color: var(--ink-soft); }
+.stat + .stat { border-inline-start: 1px solid var(--line); }
+
+/* ---------- journey timeline: vertical spine, gold dates ---------- */
+.timeline {
+  list-style: none; margin: 48px 0 0; padding: 0;
+  border-inline-start: 2px solid var(--line);
+}
+.timeline li { position: relative; padding: 0 32px 44px 0; padding-inline-start: 32px; }
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before {
+  content: ""; position: absolute; inset-inline-start: -8px; top: 10px;
+  width: 14px; height: 14px; border-radius: 50%;
+  background: var(--gold); border: 3px solid var(--white);
+  box-shadow: 0 0 0 1px var(--gold);
+}
+.tl-date {
+  margin: 0 0 4px; font-size: 16px; font-weight: 800; color: var(--gold);
+  font-variant-numeric: tabular-nums;
+}
+.timeline h3 { margin: 0 0 6px; }
+.timeline p { margin: 0; color: var(--ink-soft); max-width: 720px; }
+.timeline li > p:last-child { margin-bottom: 0; }
+
 /* ---------- sections ---------- */
 .kicker {
   color: var(--gold); font-weight: 800; font-size: 15px; margin-bottom: 10px;
@@ -152,7 +185,7 @@ img { max-width: 100%; height: auto; }
 }
 .program-list li {
   counter-increment: prog;
-  display: grid; grid-template-columns: 56px 220px 1fr; gap: 20px; align-items: baseline;
+  display: grid; grid-template-columns: 56px 200px 1fr; gap: 20px; align-items: baseline;
   padding: 24px 0; border-bottom: 1px solid var(--line);
 }
 .program-list li::before {
@@ -225,4 +258,7 @@ img { max-width: 100%; height: auto; }
   .site-header .btn-fb { margin-inline-start: auto; }
   .grid-2, .grid-4 { grid-template-columns: 1fr; }
   .closing { font-size: 18px; }
+  .stat b { font-size: 40px; }
+  .stats-grid { gap: 12px; }
+  .timeline li { padding-inline-start: 24px; }
 }
