@@ -1,7 +1,6 @@
 /* Sweify & Partners — v4 holding-group layout, white + green identity fix.
    Identity: WHITE + GREEN — primary green #047A33 measured from the actual
-   logo file (assets/logo.jpg); dark green #102B26 kept only as ink; gold
-   #B99B62 is a minor accent only. Cairo font.
+   logo file (assets/logo.jpg); dark green #102B26 kept only as ink. Cairo font.
    Layout follows a holding-group structure (hero → stats band → sectors →
    programs → journey timeline → values → leadership → contact):
    big numerals in the stats band, a vertical timeline for the journey,
@@ -11,8 +10,6 @@
   --green: #047A33; /* logo green, measured from assets/logo.jpg */
   --green-deep: #035C26;
   --pine: #102B26; /* guide dark green — ink only, never a surface */
-  --gold: #B99B62; /* minor accent only */
-  --gold-soft: #D9C49A;
   --ground: #FFFFFF;
   --mint: #EAF4EC;
   --card: #F4F9F4;
@@ -131,7 +128,7 @@ img { max-width: 100%; height: auto; }
 .stat span { display: block; margin-top: 6px; font-size: 15px; font-weight: 600; color: var(--ink-soft); }
 .stat + .stat { border-inline-start: 1px solid var(--line); }
 
-/* ---------- journey timeline: vertical spine, gold dates ---------- */
+/* ---------- journey timeline: vertical spine, green dates ---------- */
 .timeline {
   list-style: none; margin: 48px 0 0; padding: 0;
   border-inline-start: 2px solid var(--line);
