@@ -187,7 +187,7 @@ img { max-width: 100%; height: auto; }
 }
 .program-list li::before {
   content: counter(prog, decimal-leading-zero);
-  font-size: 15px; font-weight: 700; color: var(--gold);
+  font-size: 15px; font-weight: 700; color: var(--green);
 }
 .program-list h3 { margin: 0; font-size: 19px; }
 .program-list p { margin: 0; color: var(--ink-soft); }
